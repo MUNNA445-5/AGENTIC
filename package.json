@@ -1,1 +1,0 @@
-{"name":"mohan-gorai-3d","version":"1.0.0","type":"module","private":true,"scripts":{"build":"vite build"},"dependencies":{"three":"0.180.0","react":"19.1.1","react-dom":"19.1.1","gsap":"3.13.0","@fontsource-variable/space-grotesk":"5.2.8","@fontsource/barlow-condensed":"^5.2.0","@fontsource/dm-mono":"^5.2.5","vite":"^7.3.0"}}
